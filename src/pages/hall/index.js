@@ -105,15 +105,15 @@ const HallPage = ({
                     other special occasion in our quaint Village Hall.
                   </p>
                   <p>
-                    Our prices start from just <strong>£18 per hour</strong>{" "}
-                    Monday - Friday or <strong>£21.50 per hour</strong> on
+                    Our prices start from just <strong>£18.50 per hour</strong>{" "}
+                    Monday - Friday or <strong>£22.00 per hour</strong> on
                     weekends, where 2 hours is the minimum hire time. We have
                     special rates for local residents and repeat bookings.
                   </p>
                   <p>
                     Regular weekly Monday - Friday bookings are usually for the
                     duration of term times or 7/8 weeks block bookings; these
-                    bookings can be reduced to £14 per hour.
+                    bookings can be reduced to <strong>£14 per hour</strong>.
                   </p>
                   <p>
                     Regular monthly Monday - Friday bookings of 3 months as a
