@@ -81,7 +81,7 @@ export default class IndexPage extends React.Component {
                   when the estate was given by Henry VIII to Queen Catherine
                   Parr. We bet you didn't know that?`}
                 link={{
-                  url: "/village",
+                  url: "/history",
                   msg: "Find out more about our beautiful little village.",
                 }}
               />
